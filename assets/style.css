@@ -62,3 +62,7 @@ nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(-
 
 .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);padding:10px 16px;z-index:200}.skip:focus{left:12px;top:12px}
 [aria-invalid="true"]{border-color:#b3261e!important;box-shadow:0 0 0 2px rgba(179,38,30,.25)}
+table.credits{width:100%;border-collapse:collapse;font-size:.92rem;margin:24px 0}
+table.credits th,table.credits td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+table.credits th{font-family:var(--sans);letter-spacing:.04em;text-transform:uppercase;font-size:.78rem;color:var(--mut)}
+figure figcaption small{font-size:.78rem}

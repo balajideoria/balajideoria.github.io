@@ -32,7 +32,7 @@ document.querySelectorAll("[data-filter-group]").forEach(function(group){
  group.querySelectorAll("button").forEach(function(b){b.addEventListener("click",function(){
   group.querySelectorAll("button").forEach(function(x){x.classList.remove("on");});b.classList.add("on");
   var f=b.getAttribute("data-filter");
-  target.querySelectorAll("[data-cat]").forEach(function(card){card.classList.toggle("hidden",f!=="all"&&card.getAttribute("data-cat")!==f);});
+  target.querySelectorAll("[data-cat]").forEach(function(card){card.classList.toggle("hidden",f!=="all"&&(card.getAttribute("data-cat")||"").split(" ").indexOf(f)<0);});
  });});});
 function waLink(text){return "https://wa.me/"+WA+"?text="+encodeURIComponent(text);}
 /* Planner */
